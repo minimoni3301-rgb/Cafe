@@ -1,0 +1,44 @@
+@charset "UTF-8";
+
+/* 공통 부분 */
+html {
+font-size: 100%;
+}
+
+body {
+font-family: "나눔고딕", NanumGodic, "맑은고딕", malgunGodic, sans-serif;
+line-height: 1.7;
+color :rgba(70, 59, 44, 0.911)
+}
+
+a {
+text-decoration: none;
+}
+
+img {
+    max-width:  100%;
+}
+
+.wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 4%;
+}
+
+/* 큰배경 이미지 */
+.big-bg {
+    background-image: url("../images/main-bg.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+}
+
+/*제목*/
+/* 5em: 부모크기의 5배*/
+/* 5rem: root의 5배*/
+.page-title {
+font-family: "Philosopher", sans-serif;
+font-weight: 400;
+font-size: 5rem; /* 바디에서 정한 글자크기의 5배*/
+text-transform: uppercase;
+}
