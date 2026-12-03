@@ -1,9 +1,11 @@
 @charset "UTF-8";
 
-/* 공통 부분 */
+/*----------------------------모든 페이지 공통 부분--------------------------- */
+/* 브라우저의 기본 글꼴을 사용하겠다*/
+/* 나중에 rem 단위를 편하게 쓰거나 브라우저 설정에서 글자크기를 비율에 맞게 커지게 하기위해*/
 html {
 font-size: 100%;
-}
+} 
 
 body {
 font-family: "나눔고딕", NanumGodic, "맑은고딕", malgunGodic, sans-serif;
@@ -19,19 +21,20 @@ img {
     max-width:  100%;
 }
 
+/* 가로폭이 1100인 투명한 상자 -> 화면에 남은 부분을 양옆에 auto로 마진 */
 .wrapper {
     max-width: 1100px;
     margin: 0 auto;
     padding: 0 4%;
 }
 
-/* 큰배경 이미지 */
+/* 큰배경 이미지 규격만 (모든 페이지 동일) */
 .big-bg {
-    background-image: url("../images/main-bg.jpg");
     background-size: cover;
     background-position: center top;
     background-repeat: no-repeat;
 }
+/*-----------------------------메인 페이지-----------------------------*/
 
 /*제목*/
 /* 5em: 부모크기의 5배*/
@@ -41,4 +44,140 @@ font-family: "Philosopher", sans-serif;
 font-weight: 400;
 font-size: 5rem; /* 바디에서 정한 글자크기의 5배*/
 text-transform: uppercase;
+}
+
+
+
+/*버튼 만드는 방법1*/
+.button {
+    font-size: 1.375rem;
+    background: #62d2ff;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 18px 32px;
+}
+
+.button:hover {
+    background-color: #5fb1c0;
+}
+/*버튼 만드는 방법2 : display:block width, heigh 주고 만들기*/
+
+/*----------------------------메인페이지 : header---------------------------------*/
+
+
+.page-header{
+   display: flex;
+   justify-content: space-between;
+}
+
+.logo {
+/* 원본 비율이 있기때문에 width만 줄이면 height도 비율에 맞춰서 자동으로 줄어든다 */
+    width: 210px;
+    margin-top: 14px;
+    
+}
+
+.main-nav{
+    display: flex;
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    /* 아래 li는 자식에게 주는 방식
+     gap은 부모가 하는방식 */
+   /* gap: 30px;
+    margin-top: 34px; */ 
+}
+
+.main-nav li {
+    margin-left: 36px;
+    margin-top: 34px;
+}
+
+.main-nav a{ 
+    color: rgba(70, 59, 44, 0.911);
+
+}
+
+.main-nav a:hover {
+    color: #5fb1c0;
+}
+
+iframe {
+    width :100%
+}
+
+/*--------------------------메인페이지 :중간 부분-----------------------------*/
+#home {
+    background-image: url(../images/main-bg.jpg);
+    min-height: 100vh;
+}
+
+/* 위에서 설정한 스타일을 다시 변경할 수 있다는 것을 보여주기 위한 예제*/
+/*다른 page-title은 대문자로 하고싶은데 현재 페이지만 수정하고 싶을때*/
+.home-content .page-title {
+    text-transform: none;
+}
+
+.home-content {
+    text-align: center;
+    margin-top: 10%;
+}
+
+.home-content p {
+    font-size: 1.125rem;
+    margin: 10px 0 42px;
+
+}
+
+/*-------------------news 페이지 --------------------*/
+
+.sub-title {
+    font-size: 1.375rem;
+    padding: 0 8px 8px;
+}
+
+#news {
+    background-image: url(../images/news-bg.jpg);
+    height: 270px;
+    margin-bottom: 40px;
+}
+
+#news .page-title {
+    text-align: center;
+}
+
+.news-contents {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 50px;
+}
+
+/*news aritcle*/
+article {
+    width: 74%;
+}
+
+/*aside 부분*/
+aside {
+    width: 22%;
+}
+
+
+
+.post-info {
+    position: relative;
+    padding-top: 40px;
+    margin-bottom: 40px;
+}
+
+.post-date{
+    background: #0bd;
+    border-radius: 50%;
+    color: white;
+    width: 100px;
+    height: 100px;
+    font-size: 1.625rem;
+    text-align: center;
+    position: absolute;
+    top: 0;
+    padding-top: 10px;
 }

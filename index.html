@@ -5,19 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!--제목 줄 옆에 아이콘을 붙이기(favicon)-->
     <!-- rel은 현재 html문서와 href가 가리키는 외부 리소스와의 관계를 나타냄-->
-    <link rel="icon" type="image/png" href="images/favicon.png" />
+    <link rel="icon" type="image/png" href="images/favicon.png" /> <!--favicon.io 사이트 이용-->
 
     <title>Web Cafe</title>
 
     <!--reset css-->
-    <!--<p>나 <h>태그에 브라우저가 기본적으러 넣어주는 여백을 초기화 하는것-->
-    <!-- 방법1. <link rel="stylesheet" href="css/reset.css"> -->
+    <!--<p>나 <h>태그에 브라우저가 기본적으러 넣어주는 여백을 초기화 하는것 -->
+    <!-- 방법1. reset css 검색  <link rel="stylesheet" href="css/reset.css"> -->
+    <!-- 방법2. reset css cdn 검색 아래 링크만 head에 작성-->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css">
     
     <!--google font-->
     <!--폰트 설정 -->
     <!--1. google font 검색 후 다운로드 받아서 쓰는 방법-->
-    <!--2. google font 검색 후 직접 아래와같이 다이렉트로 쓰는 방법-->
+    <!--2. google font 검색 후 직접 아래와같이 다이렉트로 쓰는 방법 (web font)-->
     <!-- 아래 과정은 브라우저가 가져올 수 있도록 연결만 해주는 단계 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,16 +46,20 @@
                 </ul>
             </nav>
         </header>
-    </div>
 
-    <!-- home content-->
-    <div class="home-contnet wrapper">
-        <h2 class="page-title">We'll Make Your Day</h2>
-        <p>멋진 카페에서 힐링 시간을 가지세요. 
-            첨가물을 넣지 않은 재료로 건강한 음식을 만듭니다.</p>
-        <a class="button" href="menu.html">메뉴 보기</a>
-    </div>
+            <!-- home content-->
+            <div class="home-content wrapper">
+                <h2 class="page-title">We'll Make Your Day</h2>
+                <p>멋진 카페에서 힐링 시간을 가지세요. 
+                    첨가물을 넣지 않은 재료로 건강한 음식을 만듭니다.</p>
+                <a class="button" href="menu.html">메뉴 보기</a>
+             </div>
 
+
+   </div>
+
+    
+    
     
     
 </body>
