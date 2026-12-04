@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--새 파일이기때문에 favicon도 새로 해줘야함-->
+    <link rel="icon" type="image/png" href="images/favicon.png" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reset-css@5.0.2/reset.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <!--href는 연결할때 사용 -->
+    <link rel="stylesheet" href="css/style.css">
+     
+    <title>Web Cafe-News</title>
+</head>
+
+<body>
+    <div id="contact" class="big-bg">
+        <header class="page-header wrapper">
+            <h1>
+                <a href="index.html">
+                    <img class="logo" src="/images/logo.svg" alt="WEB Cafe">
+                </a>
+            </h1>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <!--헤더는 모든 페이지 동일-->
+
+        <div class="wrapper">
+            <h2 class="page-title">contact</h2>
+            <!--action은 목적지 주소-->
+            <form action="" method="get">
+               <div>
+                  <label for="name">이름</label>
+                  <input type="text" name="name" id="name">
+               </div>
+               <div>
+                  <label for="email">메일 주소</label>
+                  <input type="email" name="email" id="email">
+               </div>
+               <div class="gender">
+                <!--for는 id와 연결됨-->
+                <label>성별</label>
+                <input type="radio" name="gender" id="men">
+                <label for="men">남자</label>
+                <input type="radio" name="gender" id="woman">
+                <label for="woman">여자</label>
+               </div>
+               <div>
+                  <label for="message">메세지</label>
+                  <!--여러줄은 textarea를 사용-->
+                  <textarea name="message" id="message"></textarea>
+               </div>
+               <div>
+                <input type="submit" value="전송" class="button" />
+                <!--<button type="submit"class="button">전송</button> 동일-->
+               </div>
+            </form>
+        </div>
+    </div>
+
+    <section id="location">
+        <div class="wrapper">
+            <div class="location-info">
+                <h3 class="sub-title">카페 마곡나루점</h3>
+                <p>주소: 서울 광진구 ○○○ ○○○○<br>
+                    220-33 oooooo<br>
+                    전화번호 : 090-111-2222<br>
+                    영업시간 : 매일 07:00 ~ 20:00 
+                 </p>
+            </div>
+        <!--지도-->
+        <div class="location-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m5!3m3!1m2!1s0x3568ebf31af65223%3A0xb3969a3821eb778e!2z67KU7Zal67mM65Sp!5e0!3m2!1sko!2skr!4v1796368391534!5m2!1sko!2skr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        </div>
+    </section>
+
+    <!--social media-->
+    <section id="sns">
+        <div class="wrapper">
+            <div class="sns-box">
+                <h3>Facebook</h3>
+                <iframe></iframe>
+            </div>
+            <div class="sns-box">
+                <h3>Twitter</h3>
+                <iframe></iframe>
+            </div>
+            <div class="sns-box">
+                <h3>YouTube</h3>
+                <iframe width="741" height="417" src="https://www.youtube.com/embed/PWpCB74AIeM" title="HISFFEE coffee 히스피커피" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+       
+            
+
+       
+    
+
+
+
+    <footer>
+        <div class="wrapper">
+                <p><small>&copy;2026 Green Info</small></p>
+        </div>
+    </footer>
+
+        
+    
+</body>
+</html>

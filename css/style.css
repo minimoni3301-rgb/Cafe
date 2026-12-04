@@ -34,33 +34,22 @@ img {
     background-position: center top;
     background-repeat: no-repeat;
 }
-/*-----------------------------메인 페이지-----------------------------*/
 
-/*제목*/
-/* 5em: 부모크기의 5배*/
-/* 5rem: root의 5배*/
-.page-title {
-font-family: "Philosopher", sans-serif;
-font-weight: 400;
-font-size: 5rem; /* 바디에서 정한 글자크기의 5배*/
-text-transform: uppercase;
-}
-
-
-
-/*버튼 만드는 방법1*/
-.button {
-    font-size: 1.375rem;
-    background: #62d2ff;
+footer {
+    background: #432;
     color: #ffffff;
-    border-radius: 5px;
-    padding: 18px 32px;
+    text-align: center;
+    padding: 26px;
+    font-size: 0.89rem;
 }
 
-.button:hover {
-    background-color: #5fb1c0;
+.sub-title {
+    font-size: 1.375rem;
+    padding: 0 8px 8px;
+    border-bottom: 2px #0bd solid;
+    /* border : 상하좌우 , border-bottom :아래쪽 선만*/
+    font-weight: normal;
 }
-/*버튼 만드는 방법2 : display:block width, heigh 주고 만들기*/
 
 /*----------------------------메인페이지 : header---------------------------------*/
 
@@ -90,6 +79,7 @@ text-transform: uppercase;
 .main-nav li {
     margin-left: 36px;
     margin-top: 34px;
+    list-style: none;
 }
 
 .main-nav a{ 
@@ -106,6 +96,34 @@ iframe {
 }
 
 /*--------------------------메인페이지 :중간 부분-----------------------------*/
+
+/*제목*/
+/* 5em: 부모크기의 5배*/
+/* 5rem: root의 5배*/
+.page-title {
+font-family: "Philosopher", sans-serif;
+font-weight: 400;
+font-size: 5rem; /* 바디에서 정한 글자크기의 5배*/
+text-transform: uppercase;
+}
+
+
+
+/*버튼 만드는 방법1*/
+.button {
+    font-size: 1.375rem;
+    background: #62d2ff;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 18px 32px;
+}
+
+.button:hover {
+    background-color: #5fb1c0;
+}
+/*버튼 만드는 방법2 : display:block width, heigh 주고 만들기*/
+
+
 #home {
     background-image: url(../images/main-bg.jpg);
     min-height: 100vh;
@@ -130,10 +148,7 @@ iframe {
 
 /*-------------------news 페이지 --------------------*/
 
-.sub-title {
-    font-size: 1.375rem;
-    padding: 0 8px 8px;
-}
+
 
 #news {
     background-image: url(../images/news-bg.jpg);
@@ -164,8 +179,9 @@ aside {
 
 
 .post-info {
+    /*부모한테 relative 안걸고 하면 웹페이지 전체 화면에 적용됨*/
     position: relative;
-    padding-top: 40px;
+    padding-top: 4px;
     margin-bottom: 40px;
 }
 
@@ -177,7 +193,159 @@ aside {
     height: 100px;
     font-size: 1.625rem;
     text-align: center;
+    /*정확한 위치를 지정하고싶을때*/
     position: absolute;
     top: 0;
-    padding-top: 10px;
+   padding-top: 10px;
 }
+
+.post-date>span {
+    font-size: 1rem;
+    border-top :1.5px  rgb(255, 255, 255) solid;
+    padding-top: 6px;
+    display: block; /*부모의 크기만큼 블록이 생성*/
+    width: 60%;
+    margin: 0 auto;
+}
+
+
+
+.post-title {
+    font-family: "Yu Mincho", serif;
+    font-size: 2rem;
+
+}
+
+.post-title, .post-cat {
+    margin-left: 120px;
+}
+
+article p {
+    margin-top: 20px;
+}
+
+/*----------------new의 aside 부분 ---------------*/
+
+.sub-menu {
+    margin-bottom: 60px;
+    list-style: none; /* 배열앞에 나오는 동그라미나 네모 없애기,리셋에 포함*/
+}
+
+.sub-menu li {
+    border-bottom: 0.5px solid rgb(221, 221, 221);
+}
+
+.sub-menu a{
+    color: #432;
+     padding: 10px;
+     display: block;
+}
+
+.sub-menu a:hover {
+    color: #0bd;
+}
+
+aside p {
+    padding: 12px 10px;
+}
+
+
+
+
+/*-------------------------menu 페이지------------------------*/
+
+
+#menu {
+    background-image: url(/images/menu-bg.jpg);
+    min-height: 100vh;
+  
+}
+
+.menu-content {
+    max-width: 560px;
+    margin-top: 10%;
+    .page-title {
+        text-align: center;
+    }
+   p {
+    font-size: 1.125rem;
+    margin: 10px 0 0 0;
+}
+}
+
+.grid {
+    display: grid;
+    gap : 26px;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    margin-top: 6%;
+    margin-bottom: 50px;
+}
+
+
+/*------------------contack 페이지---------------------*/
+#contact {
+    background-image: url(../images/contact-bg.jpg);
+    min-height: 100vh;
+}
+form div{
+    margin-bottom: 15px;
+}
+label:not(.gender>label) {
+    font-size: 1.125rem;
+    margin-bottom: 10px;
+    display: block;
+}
+
+
+
+
+input, textarea {
+    background: rgba(255, 255, 255, 0.5);
+    border :1px solid #fff;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 1rem;
+}
+
+input[type="text"],
+input[type="email"] {
+    width :100%;
+    max-width: 320px;
+}
+
+textarea{
+    width: 100%;
+    max-width: 320px;
+    height: 6rem;
+}
+
+input[type="submit"] {
+    border: none;
+    cursor: pointer;
+    line-height: 1;
+}
+
+#location {
+    padding: 4% 0;
+    .wrapper {
+        display: flex;
+        justify-content: space-between;
+
+       
+    }
+}
+
+
+.location-map {
+    width: 74%;
+}
+
+
+.location-info {
+    width: 22%;
+    p {
+        padding: 12px 10px;
+    }
+}
+
+
